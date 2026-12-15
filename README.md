@@ -76,6 +76,7 @@ LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/alcohol-101/My-LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | undefined |
+| [0005-longest-palindromic-substring](https://github.com/alcohol-101/My-LeetCode/tree/main/0005-longest-palindromic-substring/) | undefined |
 | [0010-regular-expression-matching](https://github.com/alcohol-101/My-LeetCode/tree/main/0010-regular-expression-matching/) | undefined |
 | [0044-wildcard-matching](https://github.com/alcohol-101/My-LeetCode/tree/main/0044-wildcard-matching/) | undefined |
 | [0049-group-anagrams](https://github.com/alcohol-101/My-LeetCode/tree/main/0049-group-anagrams/) | undefined |
@@ -105,6 +106,7 @@ LeetCode
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/alcohol-101/My-LeetCode/tree/main/0005-longest-palindromic-substring/) | undefined |
 | [0011-container-with-most-water](https://github.com/alcohol-101/My-LeetCode/tree/main/0011-container-with-most-water/) | undefined |
 | [0015-3sum](https://github.com/alcohol-101/My-LeetCode/tree/main/0015-3sum/) | undefined |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/alcohol-101/My-LeetCode/tree/main/0019-remove-nth-node-from-end-of-list/) | undefined |
@@ -183,6 +185,7 @@ LeetCode
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/alcohol-101/My-LeetCode/tree/main/0005-longest-palindromic-substring/) | undefined |
 | [0010-regular-expression-matching](https://github.com/alcohol-101/My-LeetCode/tree/main/0010-regular-expression-matching/) | undefined |
 | [0042-trapping-rain-water](https://github.com/alcohol-101/My-LeetCode/tree/main/0042-trapping-rain-water/) | undefined |
 | [0044-wildcard-matching](https://github.com/alcohol-101/My-LeetCode/tree/main/0044-wildcard-matching/) | undefined |
@@ -514,4 +517,8 @@ LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/alcohol-101/My-LeetCode/tree/main/0075-sort-colors/) | undefined |
+## Manacher 算法
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/alcohol-101/My-LeetCode/tree/main/0005-longest-palindromic-substring/) | undefined |
 <!---LeetCode Topics End-->
