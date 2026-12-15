@@ -12,17 +12,19 @@
 class Solution {
 public:
     int maxDepth(TreeNode* root) {
-        if(root==nullptr)return 0;
-        int dep=now_dep(root);
-        return dep;
+        int d=0;
+        if(!root)return 0;
+        queue<TreeNode*>q;q.push(root);
+        while(!q.empty()){
+            ++d;
+            int n=q.size();
+            for(int i=0;i<n;i++){
+                auto it=q.front();q.pop();
+                if(it->left)q.push(it->left);
+                if(it->right)q.push(it->right);
+            }
+        }
+        return d;
     }
-    int now_dep(TreeNode *node){
-        int count=0;
-        if(node!=nullptr)count++;
-        else return 0;
-        int l=now_dep(node->left);
-        int r=now_dep(node->right);
-        count+= l>r?l:r;
-        return count;
-    }
+    
 };
