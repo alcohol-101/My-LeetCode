@@ -22,6 +22,7 @@ LeetCode
 | [0055-jump-game](https://github.com/alcohol-101/My-LeetCode/tree/main/0055-jump-game/) | undefined |
 | [0056-merge-intervals](https://github.com/alcohol-101/My-LeetCode/tree/main/0056-merge-intervals/) | undefined |
 | [0073-set-matrix-zeroes](https://github.com/alcohol-101/My-LeetCode/tree/main/0073-set-matrix-zeroes/) | undefined |
+| [0075-sort-colors](https://github.com/alcohol-101/My-LeetCode/tree/main/0075-sort-colors/) | undefined |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/alcohol-101/My-LeetCode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | undefined |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/alcohol-101/My-LeetCode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | undefined |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/alcohol-101/My-LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | undefined |
@@ -109,6 +110,7 @@ LeetCode
 | [0019-remove-nth-node-from-end-of-list](https://github.com/alcohol-101/My-LeetCode/tree/main/0019-remove-nth-node-from-end-of-list/) | undefined |
 | [0027-remove-element](https://github.com/alcohol-101/My-LeetCode/tree/main/0027-remove-element/) | undefined |
 | [0042-trapping-rain-water](https://github.com/alcohol-101/My-LeetCode/tree/main/0042-trapping-rain-water/) | undefined |
+| [0075-sort-colors](https://github.com/alcohol-101/My-LeetCode/tree/main/0075-sort-colors/) | undefined |
 | [0141-linked-list-cycle](https://github.com/alcohol-101/My-LeetCode/tree/main/0141-linked-list-cycle/) | undefined |
 | [0142-linked-list-cycle-ii](https://github.com/alcohol-101/My-LeetCode/tree/main/0142-linked-list-cycle-ii/) | undefined |
 | [0148-sort-list](https://github.com/alcohol-101/My-LeetCode/tree/main/0148-sort-list/) | undefined |
@@ -128,6 +130,7 @@ LeetCode
 | [0015-3sum](https://github.com/alcohol-101/My-LeetCode/tree/main/0015-3sum/) | undefined |
 | [0049-group-anagrams](https://github.com/alcohol-101/My-LeetCode/tree/main/0049-group-anagrams/) | undefined |
 | [0056-merge-intervals](https://github.com/alcohol-101/My-LeetCode/tree/main/0056-merge-intervals/) | undefined |
+| [0075-sort-colors](https://github.com/alcohol-101/My-LeetCode/tree/main/0075-sort-colors/) | undefined |
 | [0148-sort-list](https://github.com/alcohol-101/My-LeetCode/tree/main/0148-sort-list/) | undefined |
 | [0179-largest-number](https://github.com/alcohol-101/My-LeetCode/tree/main/0179-largest-number/) | undefined |
 | [0215-kth-largest-element-in-an-array](https://github.com/alcohol-101/My-LeetCode/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
@@ -385,6 +388,7 @@ LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/alcohol-101/My-LeetCode/tree/main/0056-merge-intervals/) | undefined |
+| [0075-sort-colors](https://github.com/alcohol-101/My-LeetCode/tree/main/0075-sort-colors/) | undefined |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -506,4 +510,8 @@ LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1250-longest-common-subsequence](https://github.com/alcohol-101/My-LeetCode/tree/main/1250-longest-common-subsequence/) | undefined |
+## 冒泡排序
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/alcohol-101/My-LeetCode/tree/main/0075-sort-colors/) | undefined |
 <!---LeetCode Topics End-->
