@@ -35,7 +35,7 @@ public:
                 cur += k.top(); k.pop();
             }
         }
-        cur += sign * num; num = 0;
-        return cur;
+        cur += sign * num; 
+        return static_cast<int>(cur);
     }
 };
