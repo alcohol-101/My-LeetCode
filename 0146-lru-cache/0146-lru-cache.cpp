@@ -6,7 +6,7 @@ public:
     
     int get(int key) {
         auto it=cache.find(key);
-        if(it!=cache.end()){  
+        if(it!=cache.end()){
             lru.splice(lru.begin(),lru,it->second);
             return it->second->second;
         }
@@ -20,13 +20,13 @@ public:
             lru.splice(lru.begin(),lru,it->second);
         }
         else{
-            if(lru.size()>=cap){
-                int old_key=lru.back().first;
-                cache.erase(old_key);
+            while(cache.size()>=cap){
+                auto k=lru.back().first;
                 lru.pop_back();
+                cache.erase(k);
             }
-            lru.push_front({key,value});
-            cache[key] = lru.begin();
+            lru.push_front(make_pair(key,value));
+            cache[key]=lru.begin();
         }
     }
 
