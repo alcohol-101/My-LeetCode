@@ -71,6 +71,7 @@ LeetCode
 | [0290-word-pattern](https://github.com/alcohol-101/My-LeetCode/tree/main/0290-word-pattern/) | undefined |
 | [0347-top-k-frequent-elements](https://github.com/alcohol-101/My-LeetCode/tree/main/0347-top-k-frequent-elements/) | undefined |
 | [0438-find-all-anagrams-in-a-string](https://github.com/alcohol-101/My-LeetCode/tree/main/0438-find-all-anagrams-in-a-string/) | undefined |
+| [0460-lfu-cache](https://github.com/alcohol-101/My-LeetCode/tree/main/0460-lfu-cache/) | undefined |
 | [0560-subarray-sum-equals-k](https://github.com/alcohol-101/My-LeetCode/tree/main/0560-subarray-sum-equals-k/) | undefined |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/alcohol-101/My-LeetCode/tree/main/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | undefined |
 ## String
@@ -176,6 +177,7 @@ LeetCode
 | [0160-intersection-of-two-linked-lists](https://github.com/alcohol-101/My-LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0206-reverse-linked-list](https://github.com/alcohol-101/My-LeetCode/tree/main/0206-reverse-linked-list/) | undefined |
 | [0234-palindrome-linked-list](https://github.com/alcohol-101/My-LeetCode/tree/main/0234-palindrome-linked-list/) | undefined |
+| [0460-lfu-cache](https://github.com/alcohol-101/My-LeetCode/tree/main/0460-lfu-cache/) | undefined |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -289,10 +291,12 @@ LeetCode
 | [0208-implement-trie-prefix-tree](https://github.com/alcohol-101/My-LeetCode/tree/main/0208-implement-trie-prefix-tree/) | undefined |
 | [0232-implement-queue-using-stacks](https://github.com/alcohol-101/My-LeetCode/tree/main/0232-implement-queue-using-stacks/) | undefined |
 | [0295-find-median-from-data-stream](https://github.com/alcohol-101/My-LeetCode/tree/main/0295-find-median-from-data-stream/) | undefined |
+| [0460-lfu-cache](https://github.com/alcohol-101/My-LeetCode/tree/main/0460-lfu-cache/) | undefined |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/alcohol-101/My-LeetCode/tree/main/0146-lru-cache/) | undefined |
+| [0460-lfu-cache](https://github.com/alcohol-101/My-LeetCode/tree/main/0460-lfu-cache/) | undefined |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
