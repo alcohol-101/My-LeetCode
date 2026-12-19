@@ -27,15 +27,14 @@ public:
     void put(int key, int value) {
         auto it=m.find(key);
         if(it==m.end()){
-            if(count==cap){//达到上限，删一个
+            if(m.size()==cap){//达到上限，删一个
                 auto sc=lfu[cur_min].back();
                 int k=sc.key;
                 m.erase(k);
                 lfu[cur_min].pop_back();
-                count--;
+                
             }
             lfu[1].push_front({key,value,1});
-            count++;
             m[key]=lfu[1].begin();
             cur_min=1;
         }
@@ -54,7 +53,7 @@ public:
         }
     }
 
-    int cap,count=0;
+    int cap;
     vector<list<Node>>lfu;
     unordered_map<int,list<Node>::iterator>m;
     int cur_min=0;
