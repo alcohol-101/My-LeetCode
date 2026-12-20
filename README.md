@@ -44,6 +44,7 @@ LeetCode
 | [0347-top-k-frequent-elements](https://github.com/alcohol-101/My-LeetCode/tree/main/0347-top-k-frequent-elements/) | undefined |
 | [0518-coin-change-ii](https://github.com/alcohol-101/My-LeetCode/tree/main/0518-coin-change-ii/) | undefined |
 | [0560-subarray-sum-equals-k](https://github.com/alcohol-101/My-LeetCode/tree/main/0560-subarray-sum-equals-k/) | undefined |
+| [0695-max-area-of-island](https://github.com/alcohol-101/My-LeetCode/tree/main/0695-max-area-of-island/) | undefined |
 | [0895-shortest-path-to-get-all-keys](https://github.com/alcohol-101/My-LeetCode/tree/main/0895-shortest-path-to-get-all-keys/) | undefined |
 | [0954-maximum-sum-circular-subarray](https://github.com/alcohol-101/My-LeetCode/tree/main/0954-maximum-sum-circular-subarray/) | undefined |
 | [1036-rotting-oranges](https://github.com/alcohol-101/My-LeetCode/tree/main/1036-rotting-oranges/) | undefined |
@@ -258,6 +259,7 @@ LeetCode
 | [0332-reconstruct-itinerary](https://github.com/alcohol-101/My-LeetCode/tree/main/0332-reconstruct-itinerary/) | undefined |
 | [0437-path-sum-iii](https://github.com/alcohol-101/My-LeetCode/tree/main/0437-path-sum-iii/) | undefined |
 | [0543-diameter-of-binary-tree](https://github.com/alcohol-101/My-LeetCode/tree/main/0543-diameter-of-binary-tree/) | undefined |
+| [0695-max-area-of-island](https://github.com/alcohol-101/My-LeetCode/tree/main/0695-max-area-of-island/) | undefined |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -332,6 +334,7 @@ LeetCode
 | [0207-course-schedule](https://github.com/alcohol-101/My-LeetCode/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/alcohol-101/My-LeetCode/tree/main/0226-invert-binary-tree/) | undefined |
 | [0322-coin-change](https://github.com/alcohol-101/My-LeetCode/tree/main/0322-coin-change/) | undefined |
+| [0695-max-area-of-island](https://github.com/alcohol-101/My-LeetCode/tree/main/0695-max-area-of-island/) | undefined |
 | [0895-shortest-path-to-get-all-keys](https://github.com/alcohol-101/My-LeetCode/tree/main/0895-shortest-path-to-get-all-keys/) | undefined |
 | [0998-check-completeness-of-a-binary-tree](https://github.com/alcohol-101/My-LeetCode/tree/main/0998-check-completeness-of-a-binary-tree/) | undefined |
 | [1036-rotting-oranges](https://github.com/alcohol-101/My-LeetCode/tree/main/1036-rotting-oranges/) | undefined |
@@ -345,6 +348,7 @@ LeetCode
 | [0200-number-of-islands](https://github.com/alcohol-101/My-LeetCode/tree/main/0200-number-of-islands/) | undefined |
 | [0221-maximal-square](https://github.com/alcohol-101/My-LeetCode/tree/main/0221-maximal-square/) | undefined |
 | [0240-search-a-2d-matrix-ii](https://github.com/alcohol-101/My-LeetCode/tree/main/0240-search-a-2d-matrix-ii/) | undefined |
+| [0695-max-area-of-island](https://github.com/alcohol-101/My-LeetCode/tree/main/0695-max-area-of-island/) | undefined |
 | [0895-shortest-path-to-get-all-keys](https://github.com/alcohol-101/My-LeetCode/tree/main/0895-shortest-path-to-get-all-keys/) | undefined |
 | [1036-rotting-oranges](https://github.com/alcohol-101/My-LeetCode/tree/main/1036-rotting-oranges/) | undefined |
 ## Simulation
@@ -433,6 +437,7 @@ LeetCode
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/alcohol-101/My-LeetCode/tree/main/0128-longest-consecutive-sequence/) | undefined |
 | [0200-number-of-islands](https://github.com/alcohol-101/My-LeetCode/tree/main/0200-number-of-islands/) | undefined |
+| [0695-max-area-of-island](https://github.com/alcohol-101/My-LeetCode/tree/main/0695-max-area-of-island/) | undefined |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
