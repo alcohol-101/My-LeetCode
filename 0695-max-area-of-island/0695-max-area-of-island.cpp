@@ -6,8 +6,10 @@ public:
         for(int i=0;i<grid.size();i++){
             for(int j=0;j<grid[0].size();j++){
                 int area=0;
-                if(grid[i][j]==1){dr(grid,i,j,area);
-                max_area=max(max_area,area);}
+                if(grid[i][j]==1){
+                    dr(grid,i,j,area);
+                    max_area=max(max_area,area);
+                }
             }
         }
         return max_area;
